@@ -1,0 +1,45 @@
+hr {
+    margin: 0;
+}
+
+.rodapé {
+    background-color: var(--branco);
+    padding: 1em;
+}
+.lista-radapé{
+    display: none;
+}
+
+@media screen and (min-width: 1024px) {
+    .rodapé{
+        display: flex;
+        justify-content: space-around
+    }
+    .lista-rodapé__item{
+        display: flex;
+        align-items: center;
+        margin: 1em 0;
+        
+    }
+    .lista-radapé{
+        display: block;
+    }
+    .lista-rodapé__link{
+        color: gray;
+        text-decoration: none;
+        margin-left: 0.6em;
+    }
+    .lista-radapé__titulo{
+        font-size: 14px;
+        color: rgb(152, 147, 147);
+    }
+
+    
+}
+
+@media screen and(min-width: 1728px){
+    .lista-radapé{
+        border-left: 1px solid gray;
+        padding-left: 1em;
+    }
+}
